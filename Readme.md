@@ -7,11 +7,11 @@
 
 ---
 
-## ✅ About This Project
+##  About This Project
 This is a **Queue Data Structure Visualizer** built as a **DSA mini project** to understand how a **Queue (FIFO)** works in a simple and interactive way.
 
 A queue follows:
-✅ **First In → First Out (FIFO)**  
+ **First In → First Out (FIFO)**  
 - Insert happens at **Rear**
 - Delete happens from **Front**
 
@@ -19,7 +19,7 @@ This project helps in learning queue operations with a clean UI and live output.
 
 ---
 
-## 🚀 What This Project Does
+##  What This Project Does
 You can perform and visualize the following operations:
 
 - **Enqueue** → Add an element into the queue
@@ -33,22 +33,22 @@ You can perform and visualize the following operations:
 
 ---
 
-## 🔥 Live Demo (GitHub Pages)
-👉 https://sagr12004.github.io/REPO_NAME/
+##  Live Demo (GitHub Pages)
+👉  https://sagr12004.github.io/DSA-VISUAL-LEARNING/
 
 
 ---
 
-## 🧠 Why This Project?
+##  Why This Project?
 This project is useful for:
-✅ DSA learners  
-✅ Understanding FIFO logic  
-✅ Visual learning instead of only theory  
-✅ Mini project for college / portfolio  
+DSA learners  
+Understanding FIFO logic  
+Visual learning instead of only theory  
+Mini project for college / portfolio  
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 - **HTML5**
 - **CSS3**
 - **JavaScript**
