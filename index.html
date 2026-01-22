@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Queue Data Structure Visualization</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Anime.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Top Right Icons -->
+<div class="top-icons">
+    <a href="https://github.com/sagr12004" target="_blank" title="GitHub">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg">
+    </a>
+    <a href="https://www.linkedin.com/in/sagarssavadatti2004" target="_blank" title="LinkedIn">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg">
+    </a>
+    <a href="mailto:sagarssavadatti2004@gmail.com" title="Gmail">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg">
+    </a>
+</div>
+
+<!-- Intro Section -->
+<section class="intro-section">
+    <h2 id="introText"></h2>
+</section>
+
+<h1>Queue Data Structure Visualization</h1>
+
+<p class="definition">
+    Queue follows <b>FIFO</b>. Insertion happens at the <b>Rear</b> and deletion happens at the <b>Front</b>.
+</p>
+
+<!-- Capacity -->
+<div class="setup">
+    <input type="number" id="capacityInput" placeholder="Enter Queue Capacity" min="1">
+    <button onclick="setCapacity()">Set Capacity</button>
+    <button onclick="resetQueue()">Reset</button>
+</div>
+
+<!-- Controls -->
+<div class="controls hidden" id="controls">
+    <input type="number" id="valueInput" placeholder="Positive number only" min="1">
+    <button id="enqueueBtn" onclick="enqueue()">Enqueue</button>
+    <button id="dequeueBtn" onclick="dequeue()">Dequeue</button>
+    <button onclick="peek()">Front</button>
+    <button onclick="rear()">Rear</button>
+    <button onclick="isEmpty()">isEmpty</button>
+    <button onclick="size()">Size</button>
+    <button onclick="clearQueue()">Clear</button>
+</div>
+
+<!-- Queue -->
+<div class="queue-wrapper">
+    <div class="label">FRONT</div>
+    <div class="queue-grid" id="queue"></div>
+    <div class="label">REAR</div>
+</div>
+
+<div class="output" id="output"></div>
+
+<!-- Definition Panel -->
+<div class="definition-panel">
+    <h3 id="opTitle">Queue Operation</h3>
+    <p id="opDesc">Click any operation button to see its definition.</p>
+</div>
+
+<!-- Footer -->
+<footer class="simple-footer">
+    <p>Created with <span class="heart">❤</span> by <strong>Sagar</strong></p>
+    <p class="presented">
+         <strong>QUEUE AND ITS OPERATIONS</strong><br>
+       
+    </p>
+    <p class="copyright">© 2025 All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

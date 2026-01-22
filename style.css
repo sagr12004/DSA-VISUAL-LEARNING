@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    color: #e6edf3;
+    text-align: center;
+
+    /* Technical Grid Background */
+    background-color: #0b0f14;
+    background-image:
+        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+    background-size: 40px 40px;
+    animation: gridMove 30s linear infinite;
+}
+
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+body > * {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+/* Top Right Icons */
+.top-icons {
+    position: fixed;
+    top: 18px;
+    right: 20px;
+    display: flex;
+    gap: 14px;
+    z-index: 1000;
+}
+
+.top-icons img {
+    width: 26px;
+    filter: brightness(1.3);
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.top-icons img:hover {
+    transform: translateY(-2px) scale(1.1);
+    filter: brightness(1.7);
+}
+
+/* Intro Section */
+.intro-section {
+    margin-top: 70px;
+    margin-bottom: 40px;
+}
+
+.intro-section h2 {
+    font-family: "Times New Roman", serif;
+    font-size: 30px;
+    font-weight: 500;
+    color: #7dd3fc;
+    text-shadow: 0 0 12px rgba(125, 211, 252, 0.6);
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Headings */
+h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.definition {
+    font-size: 15px;
+    color: #9aa4b2;
+    margin-bottom: 25px;
+}
+
+/* Cards */
+.setup, .controls, .definition-panel {
+    background: rgba(17, 22, 29, 0.9);
+    border: 1px solid #1f2630;
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+input {
+    background: #0b0f14;
+    border: 1px solid #1f2630;
+    color: #e6edf3;
+    padding: 10px 14px;
+    border-radius: 8px;
+}
+
+/* Buttons */
+button {
+    background: #1f6feb;
+    border: none;
+    color: white;
+    padding: 10px 16px;
+    margin: 6px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 12px rgba(31, 111, 235, 0.6);
+}
+
+button:disabled {
+    background: #30363d;
+    box-shadow: none;
+}
+
+/* Queue */
+.queue-wrapper {
+    margin-top: 30px;
+    padding: 24px;
+    background: rgba(14, 19, 26, 0.9);
+    border-radius: 18px;
+}
+
+.queue-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 72px);
+    gap: 14px;
+    justify-content: center;
+}
+
+.queue-box {
+    width: 72px;
+    height: 72px;
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    position: relative;
+}
+
+.queue-box.front::after {
+    content: "FRONT";
+    position: absolute;
+    top: -18px;
+    font-size: 10px;
+    background: #1f6feb;
+    padding: 2px 6px;
+    border-radius: 999px;
+}
+
+.queue-box.rear::after {
+    content: "REAR";
+    position: absolute;
+    bottom: -18px;
+    font-size: 10px;
+    background: #f59e0b;
+    padding: 2px 6px;
+    border-radius: 999px;
+}
+
+/* Output */
+.output {
+    margin-top: 18px;
+}
+
+.output.success { color: #3fb950; }
+.output.error { color: #f85149; }
+.output.info { color: #e3b341; }
+
+/* Definition Panel */
+.definition-panel h3 {
+    color: #58a6ff;
+}
+/* Simple Footer */
+.simple-footer {
+    margin-top: 60px;
+    padding: 20px 0 30px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    text-align: center;
+    font-size: 14px;
+    color: #9aa4b2;
+}
+
+.simple-footer strong {
+    color: #7dd3fc;
+    font-weight: 600;
+}
+
+/* Heart animation */
+.simple-footer .heart {
+    color: #f87171;
+    display: inline-block;
+    animation: heartbeat 1.6s infinite ease-in-out;
+}
+
+@keyframes heartbeat {
+    0% { transform: scale(1); }
+    25% { transform: scale(1.15); }
+    50% { transform: scale(1); }
+    75% { transform: scale(1.15); }
+    100% { transform: scale(1); }
+}
+
+.simple-footer .copyright {
+    margin-top: 6px;
+    font-size: 12px;
+    opacity: 0.8;
+}
+@keyframes gridMove {
+    0% {
+        background-position: 0 0;
+    }
+    100% {
+        background-position: 40px 40px;
+    }
+}
